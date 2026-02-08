@@ -1,0 +1,8 @@
+Video URL:
+https://lemur9330-u.github.io/player/?list=https://raw.githubusercontent.com/lemur9330-u/78af3ea9e0585b66/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://lemur9330-u.github.io/player/?list=https://raw.githubusercontent.com/lemur9330-u/78af3ea9e0585b66/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [Full]): https://user-images.lasyhost.tech/subtitles/d96be6822c7dedb1a346ea9bc7ec9961.ass
